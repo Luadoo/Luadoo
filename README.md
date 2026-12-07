@@ -36,7 +36,7 @@ Stable Training of Binary Neural Networks (Accepted to MTA journal)
 * End-device OpenClaw<img width="21" height="21" alt="image" src="https://github.com/user-attachments/assets/f445b36f-608b-48bd-8ff7-c134daf7e5cf" />
 * Working in Shanghai. (I am thankful to Dr.Cai)
 * Successful in compressing the models of Qwen3.5-35B-A3B and 27B or Qwen3.6 models in a medical dataset.
-* Follow up on quantization of Qwen3.8 or a new one!
+* Follow up on quantization of Qwen4 or a new one!
 * Successfully deployed DeepSeek-V4-Flash-0731-w8a8 for inference.(千亿大模型的量化部署) <img width="800" height="250" alt="image" src="https://github.com/user-attachments/assets/92002d58-2cba-47a1-bfaa-14aa01c67389" />
 
 ## Attention evolution
