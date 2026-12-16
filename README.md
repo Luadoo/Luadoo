@@ -86,6 +86,8 @@ parser - optimizer - calibrator - quantizer - debugger
 * <a target="_blank" rel="noopener noreferrer nofollow" href="https://komarev.com/ghpvc/?username=Luadoo&color=blue&style=for-the-badge">
     <img src="https://komarev.com/ghpvc/?username=Luadoo&color=green&style=plastic" alt="Profile Views" style="max-width: 100%;">
 </a>
+
+## 8)客家言:
 * 吃得苦中苦,方为人中人！ 
 * 笑看人生风云，何其美哉！🤣🤣
 * 说话形态 + 行为意识 = person
