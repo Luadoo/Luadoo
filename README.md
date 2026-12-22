@@ -4,7 +4,7 @@
 
 ## Nice to meet you! 
 
-I am a Chinese student pursuing a Ph.D. in Artificial Intelligence at Ajou University in Korea. During my Ph.D., my research interests include Model Quantization, Knowledge Distillation, and the use of the Information-Theoretic Learning approach for large language models.
+I am a Chinese student pursuing a Ph.D. in Artificial Intelligence at Ajou University in Korea. During my Ph.D., my research interests include Model Quantization, Knowledge Distillation, AI infra, and the use of the Information-Theoretic Learning approach for large language models.
 
 
 
