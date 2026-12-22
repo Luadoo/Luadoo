@@ -92,4 +92,3 @@ parser - optimizer - calibrator - quantizer - debugger
 * 笑看人生风云，何其美哉！🤣🤣
 * 说话形态 + 行为意识 = person
 * 大能者居之，无能者拒之！ 原来如此!
-* 得道者多助，失道者寡助！
