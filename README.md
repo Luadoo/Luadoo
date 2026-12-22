@@ -4,11 +4,11 @@
 
 ## Nice to meet you! 
 
-I am a Chinese student pursuing a Ph.D. in Artificial Intelligence at Ajou University in Korea. During my Ph.D., my research interests include Model Quantization, Knowledge Distillation, AI infra, and the use of the Information-Theoretic Learning approach for large language models.
+I am a Chinese Ph.D. student in Artificial Intelligence at Ajou University in Korea. During my Ph.D., my research interests include Model Quantization, Structured Pruning, Knowledge Distillation, AI infrastructure, and the use of information-theoretic learning for large language models.
 
 
 
-## My recent research interests include uncertainty awareness of the LLM-PTQ and AI infra.
+## My recent research interests include uncertainty awareness of LLM-PTQ and AI infra.
 1. Model Compression/Acceleration:  Information-theoretic learning, Neural Network Pruning, Low-rank Approximation, Knowledge Distillation, Binary Neural Networks, and Signal Processing.
 2. Related tasks: Image classification and Large Language Models with a quantization model, On-device AI.
 3. One presentation at the 2024.8.25 seminar.
