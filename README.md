@@ -4,7 +4,7 @@
 
 ## Nice to meet you! 
 
-I am a Chinese student pursuing a Ph.D. in Artificial Intelligence at Ajou University in Korea. During my Ph.D., my research interests include Model Quantization, Knowledge Distillation, and the use of the Information Theoretic Learning approach for large language models.
+I am a Chinese student pursuing a Ph.D. in Artificial Intelligence at Ajou University in Korea. During my Ph.D., my research interests include Model Quantization, Knowledge Distillation, and the use of the Information-Theoretic Learning approach for large language models.
 
 
 
@@ -15,7 +15,7 @@ I am a Chinese student pursuing a Ph.D. in Artificial Intelligence at Ajou Unive
 
 
 <p align="center">
-  <img width="236" height="177" alt="image" src="https://github.com/user-attachments/assets/98a91cc2-e5a1-4704-9212-dfc2939a7079" />
+  <img width="350" height="222" alt="image" src="https://github.com/user-attachments/assets/98a91cc2-e5a1-4704-9212-dfc2939a7079" />
 </p>
 
 Also, I am fond of mountaineering 🗻 and photography 📸. I have visited several mountains in my hometown, including Huangshan Mountain (黄山), Zipeng Mountain (紫蓬山), and Xiaobie Mountain (小别山), all of which are located in Anhui Province. Besides, I have been to '한라산백록담 - 汉拿山白鹿潭' three times on Jeju Island in South Korea. I also like binge-watching Chinese animation. 时间是最好的礼物！
