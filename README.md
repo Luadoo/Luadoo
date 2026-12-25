@@ -35,7 +35,7 @@ Stable Training of Binary Neural Networks (Accepted to MTA journal)
 * Successful in compressing the models of Qwen3.5-35B-A3B and 27B or Qwen3.6 models in a medical dataset.
 * Follow up on quantization of Qwen4 or a new one!
 * Successfully deployed DeepSeek-V4-Flash-0731-w8a8 for inference.(千亿大模型的量化部署) <img width="800" height="250" alt="image" src="https://github.com/user-attachments/assets/92002d58-2cba-47a1-bfaa-14aa01c67389" />
-* $\color{purple}{\text{We have released our Qwen4-35B-A3B-W4A16 model! Feel free to download and try it out: https://www.modelscope.cn/models/soark94/Qwen4-35B-A3B-W4A16-G128/files}}$
+* $\color{purple}{\text{We have released our Qwen4-35B-A3B-W4A16 model! Feel free to download and try it out:}}$ [ModelScope Link](https://www.modelscope.cn/models/soark94/Qwen4-35B-A3B-W4A16-G128/files)
 
 ## Attention evolution
 <img width="800" height="250" alt="image" src="https://github.com/user-attachments/assets/c96c79b5-b3ec-4972-a2ec-43e8106f04c0" />
